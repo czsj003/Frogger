@@ -1,0 +1,64 @@
+
+
+death, exploding.
+exploding, 1.png, exploding2.
+exploding2, 2.png, exploding3.
+exploding3, 3.png, exploding4.
+exploding4, 4.png, exploding5.
+exploding5, death.png, done.
+done, invisible.gif, done.
+
+point, facing0.
+facing0, point.png, facing0.
+
+frogger, facing0.
+facing0, frog.png, facing0.
+
+frogdone, facing0.
+facing0, frogdone.png, facing0.
+
+truck1, facing0.
+facing0, truck1Right.png, facing0.
+
+truck2, facing0.
+facing0, truck2Right.png, facing0.
+
+grass, facing0.
+facing0, grass2.png, facing0.
+
+traincar, facing0.
+facing0, traincar.png, facing0.
+
+traincar1, facing0.
+facing0, traincar1.png, facing0.
+
+car1, facing0.
+facing0, car1Right.png, facing0.
+
+car2, facing0.
+facing0, car2Right.png, facing0.
+
+car3, facing0.
+facing0, car3.png, facing0.
+
+snowmobile, facing0.
+facing0, snowmobileLeft.png, facing0.
+
+wood1, facing0.
+facing0, wood.png, facing0.
+
+water, facing0.
+facing0, water.png, facing0.
+
+wood2, facing0.
+facing0, wood2.png, facing0.
+
+word, facing0.
+facing0, Word.png, facing0.
+
+object, doingNothing.
+doingNothing, object1.png, doingNothing.
+
+
+invisible, doingNothing.
+doingNothing, invisible.gif, doingNothing.
